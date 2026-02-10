@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CareConnect - Healthcare Support</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>CareConnect - Healthcare Support Portal</h1>
+
+        <div class="tabs">
+            <button onclick="showForm('patient')">Request Support</button>
+            <button onclick="showForm('volunteer')">Become Volunteer</button>
+        </div>
+
+        <!-- Patient Form -->
+        <form id="patientForm" class="form">
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email" required>
+            <input type="text" placeholder="Phone" required>
+
+            <select id="supportType" required>
+                <option value="">Select Support Type</option>
+                <option value="Medical Funds">Medical Funds</option>
+                <option value="Blood Requirement">Blood Requirement</option>
+                <option value="Consultation">Consultation</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <select id="urgency" required>
+                <option value="">Urgency Level</option>
+                <option value="Low">Low</option>
+                <option value="Medium">Medium</option>
+                <option value="High">High</option>
+            </select>
+
+            <textarea placeholder="Describe your situation" required></textarea>
+
+            <button type="submit">Submit Request</button>
+        </form>
+
+        <!-- Volunteer Form -->
+        <form id="volunteerForm" class="form hidden">
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email" required>
+            <input type="text" placeholder="Phone" required>
+
+            <select required>
+                <option value="">Select Skill</option>
+                <option>Doctor</option>
+                <option>Nurse</option>
+                <option>Driver</option>
+                <option>Fundraising</option>
+                <option>General Volunteer</option>
+            </select>
+
+            <input type="text" placeholder="Location" required>
+
+            <button type="submit">Register</button>
+        </form>
+
+        <div id="responseBox" class="response hidden"></div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
